@@ -5,4 +5,6 @@
 
 Finalizar con `npm install`
 
+Limipiar las ramas creadas
+
 Volver a la [Home](Home)
